@@ -1,0 +1,25 @@
+{
+  "name": "ai-software-engineer-assignment-ts",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "This assignment evaluates your ability to:",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "vitest",
+    "start": "node --loader ts-node/esm src/test.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@types/node": "25.4.0",
+    "ts-node": "10.9.2",
+    "typescript": "5.9.3"
+  },
+  "devDependencies": {
+    "vitest": "1.6.1"
+  }
+}
